@@ -1,0 +1,38 @@
+{
+  "name": "@i.sangam/create-wp-theme",
+  "version": "1.0.2",
+  "description": "Scaffold a WordPress FSE theme with Vite + Tailwind v4 + Biome",
+  "type": "module",
+  "bin": {
+    "create-wp-theme": "bin/create-wp-theme.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "keywords": [
+    "wordpress",
+    "theme",
+    "fse",
+    "full-site-editing",
+    "vite",
+    "tailwindcss",
+    "biome",
+    "scaffolding",
+    "create",
+    "generator"
+  ],
+  "author": "lamsalsangam",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18",
+    "bun": ">=1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lamsalsangam/create-wp-theme.git"
+  },
+  "homepage": "https://github.com/lamsalsangam/create-wp-theme#readme",
+  "bugs": {
+    "url": "https://github.com/lamsalsangam/create-wp-theme/issues"
+  }
+}
